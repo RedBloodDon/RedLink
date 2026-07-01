@@ -7,6 +7,8 @@ class User(AbstractUser):
         ('RECEIVER', 'Receiver'),
         ('ADMIN', 'Admin'),
     )
+    fname = models.CharField(max_length=30, blank=True, null=True)
+    lname = models.CharField(max_length=30, blank=True, null=True)
     role = models.CharField(max_length=10, choices=role_choices)
     phone_number = models.CharField(max_length=10, blank=True, null=True)
     aadhar_number = models.CharField(max_length=12, unique=True, null=True)
