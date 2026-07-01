@@ -16,7 +16,10 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
+from authentication import urls as auth_urls
+from django.urls import include
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('api/auth/', include(auth_urls)),
 ]
